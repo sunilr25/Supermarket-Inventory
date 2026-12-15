@@ -10,11 +10,13 @@ pipeline {
             }
         }
 
-        stage('2. Validate and Test') {
-            steps {
-                bat 'py -3 -m unittest discover -s tests -p "test_*.py" -v'
-            }
-        }
+      
+       stage('2. Validate and Test') {
+           steps {
+               bat '"C:\\Users\\Sunil\\AppData\\Local\\Python\\bin\\python.exe" -m unittest discover -s tests -p "test_*.py" -v'
+           }
+       }
+
 
         stage('3. Build Docker Image') {
             steps {
